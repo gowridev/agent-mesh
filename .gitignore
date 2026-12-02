@@ -1,0 +1,10 @@
+﻿/build/
+*.beam
+erl_crash.dump
+.env
+*.pem
+*.key
+*.zip
+*.tar.gz
+.DS_Store
+Thumbs.db

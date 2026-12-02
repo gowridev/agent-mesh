@@ -1,0 +1,15 @@
+﻿name = "agent_fuse"
+version = "0.3.0"
+description = "Deterministic runtime guardrail, PII scrubber, and live constraint-broadcast proxy on BEAM"
+
+[dependencies]
+gleam_stdlib = ">= 0.44.0 and < 2.0.0"
+gleam_erlang = ">= 0.33.0 and < 2.0.0"
+gleam_otp = ">= 0.16.0 and < 2.0.0"
+gleam_json = ">= 2.0.0 and < 3.0.0"
+gleam_http = ">= 3.7.0 and < 4.0.0"
+gleam_hackney = ">= 1.2.0 and < 2.0.0"
+mist = ">= 4.0.0 and < 5.0.0"
+
+[dev-dependencies]
+gleeunit = ">= 1.2.0 and < 2.0.0"

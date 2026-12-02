@@ -1,0 +1,11 @@
+﻿name: AgentFuse CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    container: ghcr.io/gleam-lang/gleam:v1.7.0-erlang-alpine
+    steps:
+      - uses: actions/checkout@v4
+      - run: gleam deps download
+      - run: gleam build --warnings-as-errors
+      - run: gleam test

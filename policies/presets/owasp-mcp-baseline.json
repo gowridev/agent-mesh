@@ -1,0 +1,14 @@
+﻿{
+  "policy_id": "owasp-mcp-baseline-v1",
+  "mode": "Enforce",
+  "default_workflow_budget_tokens": 50000,
+  "max_consecutive_block_strikes": 3,
+  "forbidden_exfiltration_sequences": [
+    { "after_tool": "read_secrets", "block_tool": "send_email" }
+  ],
+  "tools": {
+    "query_docs": { "predicate": "AllowAllArgs" },
+    "send_email": { "predicate": "AllowedDomains", "domains": ["@acme.com"] },
+    "issue_refund": { "predicate": "RequireHumanApprovalAboveCents", "threshold_cents": 50000 }
+  }
+}
