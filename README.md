@@ -1,4 +1,4 @@
-﻿# 🛡️ AgentFuse
+﻿# 🛡️ AgentMesh
 
 **Sub-millisecond runtime guardrails, atomic token budgets, PII scrubbing, and live kill-switches for MCP & LLM agents—zero code rewrites required.**
 
@@ -6,11 +6,11 @@ Built in **Gleam on the Erlang/OTP (BEAM) VM**, AgentFuse sits transparently in 
 
 ## ⚡ 10-Second Quickstart (DEV_MODE)
 
-`ash
-docker run -p 8080:8080 -e DEV_MODE=true ghcr.io/your-org/agentfuse:latest
+```Bash
+docker run -p 8080:8080 -e DEV_MODE=true ghcr.io/your-org/agentmesh:latest
 export OPENAI_BASE_URL="http://localhost:8080/v1"
 export MCP_GATEWAY_URL="http://localhost:8080/mcp"
-`
+```
 
 ## ✨ Core Capabilities
 - **Sub-Millisecond Live Kill-Switch (:pg + process.kill):** Broadcasts EmergencyHalt across clustered BEAM nodes in <1ms, severing active SSE streams mid-sentence.
