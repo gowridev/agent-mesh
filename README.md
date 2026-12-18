@@ -15,7 +15,7 @@ export MCP_GATEWAY_URL="http://localhost:8080/mcp"
 ## ✨ Core Capabilities
 - **Sub-Millisecond Live Kill-Switch (:pg + process.kill):** Broadcasts EmergencyHalt across clustered BEAM nodes in <1ms, severing active SSE streams mid-sentence.
 - **Lock-Free Atomic Token & Spend Ledgers (ETS CAS):** 2-phase reserve/commit accounting + Diameter 500-token SSE quota slices with [DONE] auto-refunds.
-- **Zero-Trust Security & Anti-SSRF:** RS256 JWT verification (ud + 30s clock-skew leeway), canonical sorted-key JSON, Confused Deputy permission intersection, MCP schema pinning, and anti-SSRF pooled HTTP proxy (ollow_redirect: false).
+- **Zero-Trust Security & Anti-SSRF:** RS256 JWT verification (ud + 30s clock-skew leeway), canonical sorted-key JSON, Confused Deputy permission intersection, MCP schema pinning, and anti-SSRF pooled HTTP proxy (follow_redirect: false).
 - **2-Tier PII & Canary Protection:** Luhn credit-card & Verhoeff Aadhaar checksum scrubbing *before* logging, Canary prompt-exfiltration traps, and reversible [[PII:TYPE:N]] pseudonymization.
 - **Day-2 Ready:** 60s ETS TTL sweeper (JanitorActor), graceful SIGTERM pod draining, ShadowAudit mode, Prometheus /metrics, and tamper-evident HMAC-SHA256 audit logs.
 
